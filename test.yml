@@ -1,0 +1,12 @@
+
+---
+- name: Test Windows Connection
+  hosts: all
+  gather_facts: no
+
+  tasks:
+    - name: Ping Windows host
+      win_ping:
+
+    - name: Get hostname
+      win_command: hostname
