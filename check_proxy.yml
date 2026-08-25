@@ -1,0 +1,12 @@
+---
+- hosts: localhost
+  gather_facts: no
+
+  tasks:
+    - name: Check proxy variables
+      shell: env | grep -i proxy
+      register: proxy
+
+    - name: Display proxy variables
+      debug:
+        var: proxy.stdout_lines
