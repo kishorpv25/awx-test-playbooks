@@ -1,0 +1,10 @@
+---
+- name: Create folder on Windows server
+  hosts: all
+  gather_facts: no
+
+  tasks:
+    - name: Create folder
+      ansible.windows.win_file:
+        path: D:\Temp
+        state: directory
